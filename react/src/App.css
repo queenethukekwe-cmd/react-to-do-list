@@ -1,0 +1,40 @@
+.todo-container {
+  padding: 20px;
+  width: 400px;
+  transition: filter 300ms;
+}
+h1{
+  text-align: center;
+  color: #333;
+}
+input{
+  flex: 1;
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 5px;
+}
+button{
+  padding: 20px;
+  margin-left: 10px;
+ background-color:green;
+  cursor: pointer;
+}
+button:hover{
+  background-color: darkgreen;
+}
+li{
+  text-align:left;
+  justify-content: space-between;
+  padding: 8px;
+  margin-bottom: 4px;
+}
+button.delete{
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+button.delete:hover{
+  background-color: darkred;
+}
+
+
